@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!-- Root is WRONG on purpose: should be <Hotels> -->
+<Hotel xmlns="http://example.org/hotels">
+
+	<Hotel Id="INV-0001" Rating="4.2">
+		<Name>Westin</Name>
+		<Phone>480-968-8885</Phone>
+		<Phone>800-937-8461</Phone>
+		<Address>
+			<Number>11</Number>
+			<Street>E 7th St</Street>
+			<City>Tempe</City>
+			<State>AZ</State>
+			<Zip>85281</Zip>
+			<NearestAirport>Sky Harbor</NearestAirport>
+		</Address>
+	</Hotel>
+
+	<!-- Missing required attribute Id -->
+	<Hotel Rating="4.0">
+		<Name>Hyatt Place Tempe / Downtown</Name>
+		<Phone>480-207-1578</Phone>
+		<Address>
+			<Number>601</Number>
+			<Street>E 6th St</Street>
+			<City>Tempe</City>
+			<State>AZ</State>
+			<Zip>85281</Zip>
+			<NearestAirport>Sky Harbor</NearestAirport>
+		</Address>
+	</Hotel>
+
+	<!-- Missing a Phone element entirely -->
+	<Hotel Id="INV-0003">
+		<Name>Tempe Mission Palms</Name>
+		<Address>
+			<Number>60</Number>
+			<Street>E 5th St</Street>
+			<City>Tempe</City>
+			<State>AZ</State>
+			<Zip>85281</Zip>
+			<NearestAirport>Sky Harbor</NearestAirport>
+		</Address>
+	</Hotel>
+
+	<!-- Address missing closing tag (malformed) -->
+	<Hotel Id="INV-0004">
+		<Name>AC Hotel Phoenix Tempe/Downtown</Name>
+		<Phone>480-642-6140</Phone>
+		<Address>
+			<Number>100</Number>
+			<Street>E Rio Salado Pkwy</Street>
+			<City>Tempe</City>
+			<State>AZ</State>
+			<Zip>85281</Zip>
+			<NearestAirport>Sky Harbor</NearestAirport>
+			<!-- </Address> INTENTIONALLY MISSING -->
+		</Hotel>
+
+	<!-- Two Name elements -->
+	<Hotel Id="INV-0005">
+		<Name>Hilton Garden Inn Tempe ASU Area</Name>
+		<Name>Duplicate Name Should Not Exist</Name>
+		<Phone>480-966-7000</Phone>
+		<Address>
+			<Number>2102</Number>
+			<Street>E Rio Salado Pkwy</Street>
+			<City>Tempe</City>
+			<State>AZ</State>
+			<Zip>85281</Zip>
+			<NearestAirport>Sky Harbor</NearestAirport>
+		</Address>
+	</Hotel>
+
+</Hotel>
